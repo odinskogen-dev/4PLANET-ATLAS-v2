@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,300&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --blue: #2E2EFF;
+  --black: #050505;
+  --white: #FFFFFF;
+  --grid: rgba(46, 46, 255, 0.06);
+  --border: rgba(255, 255, 255, 0.08);
+  --text-dim: rgba(255, 255, 255, 0.45);
+  --text-mid: rgba(255, 255, 255, 0.7);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  background: #050505;
+  color: #ffffff;
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#__next {
+  height: 100%;
+}
+
+.atlas-grid-bg {
+  background-image:
+    linear-gradient(rgba(46, 46, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(46, 46, 255, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 2px;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border: 1px solid var(--border);
+  color: var(--text-mid);
+  white-space: nowrap;
+}
+
+.tag-blue {
+  border-color: rgba(46, 46, 255, 0.4);
+  color: #2E2EFF;
+  background: rgba(46, 46, 255, 0.08);
+}
+
+.tag-green {
+  border-color: rgba(58, 232, 111, 0.4);
+  color: #3AE86F;
+  background: rgba(58, 232, 111, 0.08);
+}
+
+.tag-orange {
+  border-color: rgba(255, 80, 35, 0.4);
+  color: #FF5023;
+  background: rgba(255, 80, 35, 0.08);
+}
+
+.tag-lime {
+  border-color: rgba(200, 255, 107, 0.4);
+  color: #C8FF6B;
+  background: rgba(200, 255, 107, 0.08);
+}
+
+.atlas-panel {
+  border-left: 1px solid var(--border);
+  background: rgba(5, 5, 5, 0.92);
+  backdrop-filter: blur(12px);
+}
+
+.section-label {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+}
+
+.panel-divider {
+  border: none;
+  border-top: 1px solid var(--border);
+  margin: 16px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 2px;
+}
+
+/* Globe canvas */
+canvas {
+  outline: none;
+}
